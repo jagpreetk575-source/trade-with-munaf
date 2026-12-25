@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Trade With Munaf</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Font: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brandBlue: '#0095E8',
+                        brandBlueDark: '#0077C2',
+                        navyText: '#0F172A',
+                        iceBg: '#F2F8FD',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Soft sky-blue glowing background matching the reference */
+        body {
+            background: radial-gradient(circle at 50% 45%, #E3F2FD 0%, #D9EEFF 40%, #EBF6FF 100%);
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Subtle outer glow ring around the top Telegram icon */
+        .icon-outer-ring {
+            background: linear-gradient(135deg, #60A5FA 0%, #818CF8 50%, #38BDF8 100%);
+            box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.35), 0 0 18px rgba(129, 140, 248, 0.25);
+        }
+
+        /* Main card soft shadow */
+        .invite-card {
+            box-shadow: 0 20px 50px -12px rgba(15, 23, 42, 0.08), 0 4px 16px -4px rgba(0, 149, 232, 0.06);
+        }
+
+        /* Primary CTA button gradient & subtle outer border glow */
+        .cta-btn-wrapper {
+            background: rgba(14, 165, 233, 0.14);
+            border-radius: 1.15rem;
+            padding: 4px;
+        }
+
+        .cta-btn {
+            background: linear-gradient(90deg, #0284C7 0%, #0EA5E9 55%, #38BDF8 100%);
+            box-shadow: 0 10px 20px -5px rgba(2, 132, 199, 0.35);
+            transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-1px) scale(1.015);
+            filter: brightness(1.05);
+            box-shadow: 0 14px 24px -5px rgba(2, 132, 199, 0.42);
+        }
+
+        .cta-btn:active {
+            transform: translateY(0) scale(0.985);
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1887114678952811');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1887114678952811&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body class="flex items-center justify-center p-4 sm:p-6">
+
+    <!-- Main Centered Card -->
+    <main class="invite-card bg-white w-full max-w-[420px] rounded-[30px] px-6 py-8 sm:px-8 sm:py-10 text-center relative overflow-hidden">
+        
+        <!-- Top Circular Telegram Icon with Outer Ring -->
+        <div class="flex justify-center mb-6">
+            <div class="icon-outer-ring p-[3.5px] rounded-full inline-flex items-center justify-center">
+                <div class="bg-white p-3.5 sm:p-4 rounded-full shadow-inner">
+                    <div class="w-16 h-16 sm:w-[68px] sm:h-[68px] rounded-full bg-gradient-to-br from-[#29B6F6] to-[#0288D1] flex items-center justify-center shadow-md">
+                        <!-- Telegram Paper Plane SVG -->
+                        <svg class="w-9 h-9 text-white -ml-0.5 mt-0.5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Headings -->
+        <div class="space-y-1.5 mb-3">
+            <p class="font-display text-xs sm:text-[13px] font-bold tracking-[0.22em] text-[#0284C7] uppercase">
+                Welcome To
+            </p>
+            <h1 class="font-display text-2xl sm:text-[32px] font-black tracking-tight text-navyText leading-tight uppercase">
+                TRADE WITH MUNAF
+            </h1>
+        </div>
+
+        <!-- Description Text -->
+        <p class="text-[14px] sm:text-[15px] text-slate-500 leading-relaxed max-w-[300px] mx-auto mb-7">
+            Join the official Trade With Munaf Telegram channel and stay connected.
+        </p>
+
+        <!-- Two-column Info Badges -->
+        <div class="grid grid-cols-2 gap-3 mb-5">
+            <!-- Left Badge: Official Channel -->
+            <div class="border border-slate-100 bg-white rounded-2xl py-3.5 px-2.5 flex flex-col items-center justify-center gap-1.5 shadow-[0_2px_10px_rgba(15,23,42,0.03)]">
+                <!-- Shield Icon -->
+                <svg class="w-5 h-5 text-[#0EA5E9]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M12.516 2.17a.75.75 0 00-1.032 0 11.209 11.209 0 01-7.877 3.08.75.75 0 00-.722.515A12.74 12.74 0 002.25 9.75c0 5.942 4.064 10.933 9.563 12.348a.749.749 0 00.374 0c5.499-1.415 9.563-6.406 9.563-12.348 0-1.39-.223-2.73-.635-3.985a.75.75 0 00-.722-.516l-.143.001c-2.996 0-5.717-1.17-7.734-3.08z" clip-rule="evenodd" />
+                </svg>
+                <span class="text-[12px] sm:text-[13px] font-bold text-navyText whitespace-nowrap">
+                    Official Channel
+                </span>
+            </div>
+
+            <!-- Right Badge: Quick Join Request -->
+            <div class="border border-slate-100 bg-white rounded-2xl py-3.5 px-2.5 flex flex-col items-center justify-center gap-1.5 shadow-[0_2px_10px_rgba(15,23,42,0.03)]">
+                <!-- Lightning Bolt Icon -->
+                <svg class="w-5 h-5 text-[#0EA5E9]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M14.615 1.595a.75.75 0 01.359.852L12.982 9.75h7.268a.75.75 0 01.548 1.262l-10.5 11.25a.75.75 0 01-1.272-.71l1.992-7.302H3.75a.75.75 0 01-.548-1.262l10.5-11.25a.75.75 0 01.913-.143z" clip-rule="evenodd" />
+                </svg>
+                <span class="text-[12px] sm:text-[13px] font-bold text-navyText whitespace-nowrap">
+                    Quick Join Request
+                </span>
+            </div>
+        </div>
+
+        <!-- Live Countdown Timer Box -->
+        <div class="bg-iceBg border border-[#E1EFFA] rounded-2xl py-4 px-5 mb-6 flex items-center justify-center gap-3.5">
+            <span class="text-[11px] sm:text-xs font-bold tracking-[0.14em] text-slate-500 uppercase">
+                Join Window
+            </span>
+            <span id="countdown" class="font-display text-2xl sm:text-[26px] font-extrabold text-[#0284C7] tracking-wider tabular-nums leading-none">
+                09:54
+            </span>
+        </div>
+
+        <!-- Primary CTA Button -->
+        <div class="cta-btn-wrapper mb-6">
+            <a 
+                href="https://t.me/+e3ucTHHzqgg2ZGY1" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="cta-btn w-full py-3.5 sm:py-4 px-5 rounded-[14px] flex items-center justify-center gap-3 text-white no-underline"
+            >
+                <!-- Small White Circular Telegram Icon -->
+                <span class="w-6 h-6 rounded-full bg-white flex items-center justify-center shrink-0">
+                    <svg class="w-3.5 h-3.5 text-[#0284C7] -ml-[1px] mt-[1px]" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+                    </svg>
+                </span>
+                <span class="font-display text-[13px] sm:text-[14.5px] font-extrabold tracking-wide uppercase">
+                    FREE JOIN CHANNEL
+                </span>
+            </a>
+        </div>
+
+        <!-- Footer Security Note -->
+        <div class="flex items-center justify-center gap-1.5 text-slate-400">
+            <!-- Lock Icon -->
+            <svg class="w-3.5 h-3.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 1a4.5 4.5 0 00-4.5 4.5V9H5a2 2 0 00-2 2v6a2 2 0 002 2h10a2 2 0 002-2v-6a2 2 0 00-2-2h-.5V5.5A4.5 4.5 0 0010 1zm3 8V5.5a3 3 0 10-6 0V9h6z" clip-rule="evenodd" />
+            </svg>
+            <span class="text-[10.5px] sm:text-[11px] font-semibold tracking-[0.18em] uppercase">
+                Secure Connection
+            </span>
+        </div>
+
+    </main>
+
+    <!-- Live Countdown Timer Script -->
+    <script>
+        (function () {
+            // Starting time: 9 minutes and 54 seconds (594 seconds)
+            const initialSeconds = (9 * 60) + 54;
+            let timeLeft = initialSeconds;
+            const countdownEl = document.getElementById('countdown');
+
+            function updateTimer() {
+                if (!countdownEl) return;
+
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+
+                // Format as MM:SS with leading zeros
+                const formattedMinutes = String(minutes).padStart(2, '0');
+                const formattedSeconds = String(seconds).padStart(2, '0');
+                countdownEl.textContent = `${formattedMinutes}:${formattedSeconds}`;
+
+                if (timeLeft > 0) {
+                    timeLeft--;
+                } else {
+                    // Stays at 00:00 once finished (change to `timeLeft = initialSeconds;` if you want it to loop)
+                    clearInterval(timerInterval);
+                }
+            }
+
+            // Run immediately, then every 1 second
+            updateTimer();
+            const timerInterval = setInterval(updateTimer, 1000);
+        })();
+    </script>
+</body>
+</html>
